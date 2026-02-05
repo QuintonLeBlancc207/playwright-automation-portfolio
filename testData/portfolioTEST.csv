@@ -1,0 +1,4 @@
+website,username,password,items,price,firstName,lastName,postalCode
+https://www.saucedemo.com/,standard_user,secret_sauce,bolt-t-shirt,15.99,Joe,Brown,L6M 3P8
+,,,backpack,29.99,,,
+,,,bike-light,9.99,,,
