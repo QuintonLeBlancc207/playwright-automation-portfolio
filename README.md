@@ -11,11 +11,12 @@ The focus of this project is on clean test structure, realistic user workflows, 
 - UI validation and workflow testing
 - Scalable test structure and configuration
 - Tests written to reflect real user behavior
-
+- Reading values from excel allowing for easy config
 
 ## Tech Stack
 - Playwright
 - JavaScript
+- Excel
 - Node.js
 - Git
 
